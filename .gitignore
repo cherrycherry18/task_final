@@ -1,0 +1,45 @@
+# General OS/files
+.DS_Store
+Thumbs.db
+*.log
+logs/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Environment files
+.env
+.env.*
+*.env
+backend/.env
+frontend/.env
+
+# Node dependencies (anywhere in repo)
+**/node_modules/
+
+# Build outputs
+dist/
+build/
+coverage/
+*.tsbuildinfo
+
+# Next.js (frontend)
+.next/
+frontend/.next/
+out/
+frontend/out/
+.turbo/
+frontend/.turbo/
+
+# Caches
+.parcel-cache/
+.cache/
+
+# IDE/editor
+.vscode/
+.idea/
+*.swp
+
+
+
